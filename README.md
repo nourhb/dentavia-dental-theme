@@ -2,6 +2,14 @@
 
 A fresh, modern **Full Site Editing (FSE)** block theme crafted for dental clinics. Clean white + teal design with soft rounded corners, a prominent **Book Appointment** call-to-action, and everything a modern practice needs to welcome new patients online.
 
+## Screenshots
+
+![Home](screenshots/home.png)
+
+![Mobile](screenshots/mobile.png)
+
+Theme preview render from the theme templates, patterns and styles. Photo placeholders stand in for the demo images, which are not included in this repository.
+
 ## Features
 
 - 🦷 **Multipage templates** — Home, Services, Team, About, Contact, plus Page, Wide Page, Single, Archive, Search and 404
